@@ -1,0 +1,132 @@
+/* Design for all language pages. Colours are the variables in :root. */
+@font-face { font-family: Display; src: url(font-display-latin.woff2) format('woff2'); font-weight: 1 1000; font-display: swap; unicode-range: U+0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2191, U+2193, U+2212; }
+@font-face { font-family: Display; src: url(font-display-latin-ext.woff2) format('woff2'); font-weight: 1 1000; font-display: swap; unicode-range: U+100-130, U+132-151, U+154-17E, U+218-21B, U+1E9E; }
+@font-face { font-family: Display; src: url(font-display-cyrillic.woff2) format('woff2'); font-weight: 1 1000; font-display: swap; unicode-range: U+301, U+400-45F, U+490-491, U+2116; }
+@font-face { font-family: Text; src: url(font-text-latin.woff2) format('woff2'); font-weight: 1 1000; font-display: swap; unicode-range: U+0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2191, U+2193, U+2212; }
+@font-face { font-family: Text; src: url(font-text-latin-ext.woff2) format('woff2'); font-weight: 1 1000; font-display: swap; unicode-range: U+100-130, U+132-151, U+154-17E, U+218-21B, U+1E9E; }
+@font-face { font-family: Text; src: url(font-text-cyrillic.woff2) format('woff2'); font-weight: 1 1000; font-display: swap; unicode-range: U+301, U+400-45F, U+490-491, U+2116; }
+/* Keeps headings narrow if the font files are missing. */
+@font-face { font-family: Fallback; src: local('Arial Bold'), local('Arial-BoldMT'), local('Roboto Bold'), local('Roboto-Bold'), local('Roboto'); size-adjust: 62%; }
+
+:root {
+  --blue: #143a8c;
+  --navy: #0b1f4b;
+  --night: #081636;
+  --accent: #1d4fc4;
+  --ink: #16161d;
+  --soft: #5a5a66;
+  --line: #d9d9e0;
+  --edge: clamp(1.25rem, 5vw, 5rem);
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { font: 400 1.125rem/1.6 Text, system-ui, sans-serif; color: var(--ink); background: #fff; }
+a { color: inherit; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+h1, h2, h3 { font-family: Display, Fallback, sans-serif; font-weight: 800; line-height: .95; text-wrap: balance; }
+h2 { font-size: clamp(2.75rem, 7vw, 5rem); }
+section { padding: clamp(4rem, 9vw, 8rem) var(--edge); }
+
+/* Hero. "lighten" melts the photo's dark background into the blue. */
+.hero { position: relative; isolation: isolate; overflow: hidden; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; padding: 0 var(--edge); background: linear-gradient(100deg, var(--blue) 20%, var(--night) 65%); color: #fff; }
+.portrait { position: absolute; z-index: -1; right: 0; top: 0; width: 64%; height: 100%; object-fit: cover; object-position: 55% 30%; mix-blend-mode: lighten; -webkit-mask-image: linear-gradient(90deg, transparent, #000 40%); mask-image: linear-gradient(90deg, transparent, #000 40%); }
+
+.bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 2rem; padding: 1.25rem 0; }
+.bar div { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.bar a { padding: .6rem 0; text-decoration: none; font-weight: 550; }
+.bar a:hover, .bar [aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+
+.intro { margin: auto 0 clamp(2rem, 6vh, 5rem); padding-top: 3rem; }
+h1 { font-size: clamp(5rem, 15.5vw, 16rem); font-weight: 900; line-height: .8; margin-left: -.03em; }
+h1 span { display: block; }
+.roles { margin-top: 1.75rem; font-weight: 600; font-size: clamp(1.1rem, 1.6vw, 1.4rem); }
+.claim { max-width: 34rem; margin-top: .5rem; font-size: clamp(1.1rem, 1.6vw, 1.4rem); line-height: 1.45; }
+.button { display: inline-block; margin-top: 1.75rem; padding: .85rem 1.6rem; background: #fff; color: var(--navy); font-weight: 700; text-decoration: none; }
+.button:hover { background: var(--ink); color: #fff; }
+
+/* Rows: used for services and for work */
+.rows { list-style: none; padding: 0; margin-top: clamp(2rem, 5vw, 4rem); border-top: 2px solid var(--ink); }
+.rows li { display: grid; gap: .5rem 2.5rem; padding: 1.6rem 0; border-bottom: 1px solid var(--line); }
+.rows h3 { font-size: clamp(1.9rem, 3.2vw, 2.6rem); }
+.rows p { max-width: 38rem; }
+.rows a { font-weight: 700; color: var(--accent); }
+.work { background: #f3f3f6; }
+.work .rows li { padding: 1.1rem 0; }
+.work .group { margin-top: clamp(2.5rem, 5vw, 4rem); font-size: 1.6rem; color: var(--accent); }
+.work .group + .rows { margin-top: .9rem; }
+.work .rows h4 { font: 700 clamp(1.6rem, 2.4vw, 2.1rem)/1.05 Display, Fallback, sans-serif; }
+.when { color: var(--soft); font-variant-numeric: tabular-nums; }
+
+/* Recordings */
+.recordings { background: var(--navy); color: #fff; }
+.videos { list-style: none; padding: 0; display: grid; gap: 2.5rem 2rem; margin-top: clamp(2rem, 5vw, 4rem); }
+.videos a { display: block; text-decoration: none; }
+.videos .play { position: relative; display: flex; align-items: end; aspect-ratio: 16 / 9; padding: 1.25rem; font-size: clamp(1.9rem, 3vw, 2.9rem); background: linear-gradient(160deg, var(--accent), var(--blue)); }
+.play::before { content: ''; position: absolute; top: 1.35rem; left: 1.35rem; width: 1.6rem; height: 1.9rem; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.videos a:hover .play { background: #fff; color: var(--blue); }
+.videos p { margin-top: .9rem; }
+.watch { display: inline-block; margin-top: .3rem; font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+
+.about { display: grid; gap: 2.5rem 6vw; }
+.about p { max-width: 38rem; }
+.about p + p { margin-top: 1.1rem; }
+.about .lead { font-size: clamp(1.35rem, 2.2vw, 1.75rem); line-height: 1.4; }
+dl { display: grid; gap: 1.1rem; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+dt { font-weight: 700; }
+
+.contact { background: var(--blue); color: #fff; }
+.contact p { max-width: 36rem; margin-top: 1.25rem; font-size: 1.25rem; }
+.social { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; margin-top: 2rem; }
+.social li:first-child { flex-basis: 100%; }
+.social a { display: inline-flex; align-items: center; gap: .6rem; min-height: 2.75rem; font-weight: 700; font-size: 1.25rem; }
+.social svg { flex: none; width: 1.5em; height: 1.5em; }
+.social .mail { gap: .35em; font: 800 clamp(1.6rem, 5.5vw, 4.5rem)/1.05 Display, Fallback, sans-serif; }
+.mail svg { width: .9em; height: .9em; }
+.mail span { min-width: 0; overflow-wrap: anywhere; }
+
+footer { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding: 2rem var(--edge); font-size: 1rem; color: var(--soft); }
+
+/* Legal page */
+.legal { max-width: 50rem; }
+.legal h1 { font-size: clamp(2.75rem, 9vw, 5rem); margin: 0; line-height: .95; }
+.legal h2 { font-size: 1.9rem; margin-top: 2.5rem; }
+.legal p { margin-top: .75rem; }
+.legal article { padding-bottom: 3rem; margin-bottom: 3rem; border-bottom: 2px solid var(--ink); }
+.legal nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-bottom: 3rem; }
+
+@media (min-width: 800px) {
+  .videos { grid-template-columns: repeat(3, 1fr); }
+  .services li { grid-template-columns: 1fr 1.6fr auto; align-items: baseline; }
+  .work .rows li { grid-template-columns: 8rem 1.3fr 1fr; align-items: baseline; }
+  .about { grid-template-columns: 1fr 1.6fr; }
+  dl div { display: grid; grid-template-columns: 9rem 1fr; }
+}
+@media (max-width: 799px) {
+  h1 { font-size: 23vw; }
+  .hero { background: linear-gradient(var(--night) 35%, var(--blue)); }
+  .bar { font-size: 1rem; }
+  .bar div { gap: 0 .9rem; }
+  .portrait { width: 100%; height: 62%; -webkit-mask-image: linear-gradient(#000 60%, transparent); mask-image: linear-gradient(#000 60%, transparent); }
+}
+@media (max-width: 799px) and (max-height: 740px) {
+  .portrait { -webkit-mask-image: linear-gradient(#000 35%, transparent 65%); mask-image: linear-gradient(#000 35%, transparent 65%); }
+}
+@media (max-width: 360px) {
+  .bar { font-size: .9rem; }
+  .bar div { gap: 0 .5rem; }
+}
+/* Phone held sideways */
+@media (min-width: 500px) and (max-height: 500px) {
+  .bar { padding: .25rem 0; }
+  .intro { padding-top: 0; margin-bottom: 1rem; }
+  .hero h1 { font-size: 21vh; }
+  .hero .roles, .hero .button { margin-top: .75rem; }
+  .hero .claim { margin-top: .25rem; font-size: 1rem; }
+  .hero .button { padding: .5rem 1.25rem; }
+  .portrait { width: 64%; height: 100%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 40%); mask-image: linear-gradient(90deg, transparent, #000 40%); }
+  .hero { background: linear-gradient(100deg, var(--blue) 20%, var(--night) 65%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

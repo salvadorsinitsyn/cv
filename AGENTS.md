@@ -60,7 +60,7 @@ You have full control of this repository. The owner's request is the approval: c
 ## Every change
 
 - Edit the files directly and keep their names. Never shorten a file or replace content with "rest unchanged".
-- Make each text change in all language files (`index.html`, `en.html`, `ru.html`), translated naturally. Keep their structure identical.
+- Make each text change in all language files (`index.html`, `en.html`), translated naturally. Keep their structure identical.
 - Never invent concerts, reviews, employers, dates, qualifications or permissions. Ask when something is missing and leave that item out until answered.
 - Finish with a short summary: what changed, one line on SEO, one line on the law if relevant, and whether it is live.
 
@@ -94,6 +94,6 @@ This means anything touching contact details, legal pages, photos, videos, music
 
 - **Concert dates:** add a section before "services" using `<ul class="rows">` in a `class="work"` section, soonest first. Remove past dates.
 - **Photos:** `.jpg` in the main folder, `<img>` with `alt`, `width` and `height`.
-- **Recordings:** replace the example titles, descriptions and `VIDEO-1` to `VIDEO-3` links with real ones in every language, or remove the examples. Link only, never embed.
+- **Recordings:** when restoring the section, add real recordings and navigation links in every language and update the privacy notice. Link only, never embed.
 - **Contact links:** the icons are inline `<svg>` in the contact section, one line per link. Keep them the same in every language, and update the Instagram and WhatsApp lines in `datenschutz.html` and the WhatsApp line in `impressum.html` too.
 - **New language:** copy `en.html` to, for example, `cs.html`; translate it; set `<html lang>` and the canonical link; add the language to the switcher and the `hreflang` lines in every page. Add it to `datenschutz.html` too.

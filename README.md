@@ -3,10 +3,10 @@
 | File | What it is |
 |---|---|
 | `index.html` | German page (the main address) |
-| `en.html`, `ru.html` | English and Russian pages |
+| `en.html` | English page |
 | `style.css` | Colours, fonts, layout for all pages |
 | `impressum.html` | Legal notice, German only |
-| `datenschutz.html` | Privacy notice, all three languages |
+| `datenschutz.html` | Privacy notice, both languages |
 | `portrait.jpg` | Your photo on the first screen |
 | `AGENTS.md` | Rules for the AI, including SEO and law |
 | `DOMAIN.md` | Domain, DNS and email: how it is set up |
@@ -30,7 +30,7 @@ This repository is public. Never upload a CV with private data, passports, contr
 
 **Фото:** назовите файл `portrait.jpg` (до 1 МБ, тёмный фон, лицо в верхней половине). На github.com в браузере: **Add file → Upload files → Commit changes**. Если размеры другие, попросите Codex их обновить.
 
-**Видео:** дайте Codex ссылку на YouTube и название. Он заменит примеры `VIDEO-1`, `VIDEO-2`, `VIDEO-3`.
+**Видео:** чтобы вернуть раздел, дайте Codex ссылку на YouTube и название записи.
 
 **Домен и почта:** сайт `https://salvadorsinitsyn.at/`, почта `mail@salvadorsinitsyn.at`. Домен и почта находятся в Infomaniak, письма пересылаются в ваш Gmail. Спам не пересылается: иногда проверяйте папку «Спам» на https://mail.infomaniak.com. Продлевайте домен каждый год. Подробно в `DOMAIN.md`. Не отправляйте пароли и коды в Codex и не загружайте их сюда.
 
@@ -54,7 +54,7 @@ If Codex says it could not publish by itself: open its pull request on GitHub an
 
 **Photo:** name it `portrait.jpg` (up to 1 MB, dark background, face in the upper half). On github.com in the browser: **Add file → Upload files → Commit changes**. If its size differs, ask Codex to update it.
 
-**Videos:** give Codex the YouTube link and title. It replaces the examples `VIDEO-1`, `VIDEO-2`, `VIDEO-3`.
+**Videos:** to restore the section, give Codex the YouTube link and recording title.
 
 **Domain and email:** website `https://salvadorsinitsyn.at/`, email `mail@salvadorsinitsyn.at`. Domain and email are at Infomaniak, and mail is forwarded to your Gmail. Spam is not forwarded: check the spam folder at https://mail.infomaniak.com now and then. Renew the domain every year. Details in `DOMAIN.md`. Never give passwords or codes to Codex or upload them here.
 

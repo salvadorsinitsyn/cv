@@ -19,7 +19,7 @@ Changing files here does not change DNS or email. Those are changed by the owner
 
 ## Page addresses
 
-- German: `https://salvadorsinitsyn.at/`, English: `https://salvadorsinitsyn.at/en.html`, Russian: `https://salvadorsinitsyn.at/ru.html`. No folder name in between.
+- German: `https://salvadorsinitsyn.at/`, English: `https://salvadorsinitsyn.at/en.html`. No folder name in between.
 - The bare address shows `index.html` by itself. Always link to it as `/`, never `/index.html`.
 - The domain is connected to this one repository, so the repository name never appears in the address and can be anything. Exception: if it is called `salvadorsinitsyn.github.io`, other GitHub Pages sites in the account also appear under this domain as `/repository-name/`.
 

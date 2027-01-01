@@ -25,7 +25,7 @@ Use your own accounts. Verification files must stay in the repository for good: 
 1. Open https://search.google.com/search-console and sign in with your Google account.
 2. Add the site: choose **Domain**, enter `salvadorsinitsyn.at`, and add the TXT entry shown in the Infomaniak DNS zone. Keep it for good.
 3. **Sitemaps** → enter the full sitemap address → **Submit**.
-4. Paste the address of each language page into the search bar at the top → **Request indexing**. Three pages: `/`, `/en.html`, `/ru.html`.
+4. Paste the address of each language page into the search bar at the top → **Request indexing**. Use `/` and `/en.html`.
 
 ### Bing (essential; DuckDuckGo takes most of its results from Bing)
 
@@ -45,12 +45,12 @@ DuckDuckGo needs no separate registration.
 1. Open https://webmaster.yandex.com/sites/add/, sign in, add the address.
 2. Choose the **HTML file** method, upload the file to the repository, then confirm. It can take up to 24 hours.
 3. **Indexing → Sitemap files** → add the sitemap address.
-4. **Reindex pages** → submit `/ru.html`.
+4. **Reindex pages** → submit `/` and `/en.html`.
 
 ## 4. Afterwards
 
 - After 1–2 weeks, search for `site:salvadorsinitsyn.at` and for your name in Latin and Cyrillic letters.
-- In Search Console, check **Pages** (three indexed; `impressum.html` and `datenschutz.html` are excluded on purpose) and **Sitemaps** (no errors).
+- In Search Console, check **Pages** (two indexed; `impressum.html` and `datenschutz.html` are excluded on purpose) and **Sitemaps** (no errors).
 - Get links. This will help more than any further change to the pages: your YouTube and Instagram profiles, Stadttheater Bad Hall, both choirs, the university, Operabase.
 - After larger changes, use **Request indexing** again. Being listed cannot be forced and can take from days to weeks.
 

@@ -4,21 +4,12 @@
     <loc>https://salvadorsinitsyn.at/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://salvadorsinitsyn.at/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://salvadorsinitsyn.at/en.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://salvadorsinitsyn.at/ru.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://salvadorsinitsyn.at/"/>
   </url>
   <url>
     <loc>https://salvadorsinitsyn.at/en.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://salvadorsinitsyn.at/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://salvadorsinitsyn.at/en.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://salvadorsinitsyn.at/ru.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://salvadorsinitsyn.at/"/>
-  </url>
-  <url>
-    <loc>https://salvadorsinitsyn.at/ru.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://salvadorsinitsyn.at/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://salvadorsinitsyn.at/en.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://salvadorsinitsyn.at/ru.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://salvadorsinitsyn.at/"/>
   </url>
 </urlset>
